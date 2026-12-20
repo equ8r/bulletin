@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f6f1e7;
+  --ink: #1f2933;
+  --navy: #1e3a4c;
+  --gold: #9a7b4f;
+  --rule: #d7cbb8;
+  --panel: #fffdf8;
+}
+
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-source-serif);
+}
+
+html,
+body {
+  min-height: 100%;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-source-sans), "Segoe UI", sans-serif;
+}
+
+.bulletin-canvas {
+  position: relative;
+  background: white;
+  box-shadow: 0 10px 30px rgba(31, 41, 51, 0.12);
+  overflow: hidden;
+}
+
+.fold-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: 1px dashed #9a7b4f;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.fold-gutter {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: rgba(154, 123, 79, 0.12);
+  pointer-events: none;
+  z-index: 4;
+}
